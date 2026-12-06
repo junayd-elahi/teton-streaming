@@ -1,5 +1,7 @@
 # Teton streaming backend
 
+Full write-up: [Sensor Streaming Backend](https://junaydelahi.dev/projects/teton-streaming.html), part of [Junayd Elahi's portfolio](https://junaydelahi.dev/).
+
 A Go and PostgreSQL service for room sensors. It accepts events over HTTP, tracks device health and room occupancy, and publishes fall alarms that consumers can resume reading after a disconnect. The [upstream challenge](https://github.com/Teton-ai/careers-challenge-streaming-backend) contains the event schema and generator.
 
 ## Run locally
